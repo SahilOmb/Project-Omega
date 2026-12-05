@@ -21,6 +21,16 @@ Omega is a full-stack web application that leverages local Large Language Models
 • Dynamic PDF Distribution: Compiles generated exams, analytical reports, and assessment results into downloadable PDFs via Spring Boot.
 • Robust Angular UI: Implements deep reactive form validation across user modules, optimized with a Server-Side Rendering (SSR) pipeline.
 
+---
+
+## 🖥️ Application Preview
+
+| Upper Dashboard View | Lower Dashboard View |
+| :---: | :---: |
+| <img width="100%" alt="Angular SSR Main Interface" src="https://github.com/user-attachments/assets/1bdb2c77-e5b2-4593-9176-7e98c922319b" /> | <img width="100%" alt="Reactive Form Validation Module" src="https://github.com/user-attachments/assets/b9c26932-5047-48fd-9855-5a4a66b9ea85" /> |
+
+---
+
  📂 Project Structure
 
 ```text
